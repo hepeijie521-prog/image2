@@ -1,0 +1,29 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# ── 生成产物：每次运行重新生成，不入库 ─────────────────
+generated-images/
+
+# ── 机密：一律不入库 ───────────────────────────────────
+# config.json 含中转站明文 key，仓库里只放 config.example.json
+config.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+credentials.*
+*secret*.json
+*secrets*.json
+.netrc
+
+# ── 编辑器与协作工具的本地缓存 ─────────────────────────
+.workbuddy/
+.idea/
+.vscode/
+.DS_Store
